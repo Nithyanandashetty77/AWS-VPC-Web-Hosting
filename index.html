@@ -1,0 +1,548 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AWS Cloud Infrastructure Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #07111f;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #0b1728;
+            border-bottom: 1px solid #1d3048;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff9900;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9900;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            padding: 70px 8%;
+            background:
+                radial-gradient(circle at top right,
+                #17365a 0%, transparent 45%),
+                #07111f;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 1px solid #ff9900;
+            border-radius: 30px;
+            color: #ff9900;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 65px);
+            line-height: 1.15;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #ff9900;
+        }
+
+        .hero p {
+            color: #a9bbd0;
+            font-size: 18px;
+            max-width: 650px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: #ff9900;
+            color: #07111f;
+        }
+
+        .primary:hover {
+            background: #ffb333;
+            transform: translateY(-3px);
+        }
+
+        .secondary {
+            border: 1px solid #40536b;
+            color: white;
+        }
+
+        .secondary:hover {
+            border-color: #ff9900;
+            color: #ff9900;
+        }
+
+        /* Sections */
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: #9aadc3;
+        }
+
+        /* Project Cards */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(230px, 1fr)
+            );
+            gap: 25px;
+        }
+
+        .card {
+            background: #101f32;
+            border: 1px solid #22364f;
+            border-radius: 15px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #ff9900;
+            box-shadow: 0 10px 35px #00000030;
+        }
+
+        .card-icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #ff9900;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #a9bbd0;
+            font-size: 15px;
+        }
+
+        /* Architecture */
+
+        .architecture {
+            background: #0b1728;
+        }
+
+        .architecture-box {
+            max-width: 900px;
+            margin: auto;
+            padding: 35px;
+            border: 1px solid #304762;
+            border-radius: 18px;
+            background: #101f32;
+        }
+
+        .architecture-box h3 {
+            text-align: center;
+            color: #ff9900;
+            margin-bottom: 25px;
+        }
+
+        .flow {
+            text-align: center;
+        }
+
+        .flow-item {
+            display: inline-block;
+            padding: 15px 25px;
+            margin: 8px;
+            border: 1px solid #40536b;
+            border-radius: 10px;
+            background: #172b42;
+            font-weight: bold;
+        }
+
+        .arrow {
+            color: #ff9900;
+            font-size: 25px;
+            margin: 5px;
+        }
+
+        .subnets {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .subnet {
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .public {
+            border: 1px solid #ff9900;
+            background: #2b2518;
+        }
+
+        .private {
+            border: 1px solid #38bdf8;
+            background: #142b3c;
+        }
+
+        .subnet h4 {
+            margin-bottom: 10px;
+        }
+
+        .subnet p {
+            color: #b8c8d9;
+            font-size: 14px;
+        }
+
+        /* Technologies */
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .tech {
+            padding: 12px 22px;
+            border: 1px solid #304762;
+            border-radius: 30px;
+            color: #d6e2ef;
+            background: #101f32;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 30px 8%;
+            background: #0b1728;
+            border-top: 1px solid #22364f;
+            color: #8da2ba;
+        }
+
+        footer span {
+            color: #ff9900;
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: auto;
+                padding-top: 80px;
+                padding-bottom: 80px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .subnets {
+                grid-template-columns: 1fr;
+            }
+
+            .architecture-box {
+                padding: 20px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <div class="logo">
+            AWS<span>Cloud</span>
+        </div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#technologies">Technologies</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <div class="tag">
+                CLOUD COMPUTING PROJECT
+            </div>
+
+            <h1>
+                Building the Future
+                with <span>AWS Cloud</span>
+            </h1>
+
+            <p>
+                A hands-on cloud infrastructure project using
+                Amazon VPC, EC2, Linux, Internet Gateway,
+                public and private subnets, and route tables
+                to deploy and host a website.
+            </p>
+
+            <div class="buttons">
+                <a href="#architecture" class="btn primary">
+                    Explore Architecture
+                </a>
+
+                <a href="#services" class="btn secondary">
+                    AWS Services
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AWS Services -->
+
+    <section id="services">
+
+        <div class="section-title">
+            <h2>AWS Services</h2>
+            <p>Core services used in this project</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">☁️</div>
+                <h3>Amazon VPC</h3>
+                <p>
+                    Create a secure and isolated virtual
+                    network to manage AWS resources.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🖥️</div>
+                <h3>Amazon EC2</h3>
+                <p>
+                    Launch Linux virtual servers to
+                    deploy and run web applications.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>Internet Gateway</h3>
+                <p>
+                    Enable internet connectivity for
+                    resources in the public subnet.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>Private Subnet</h3>
+                <p>
+                    Keep internal servers isolated
+                    from direct internet access.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Architecture -->
+
+    <section class="architecture" id="architecture">
+
+        <div class="section-title">
+            <h2>Project Architecture</h2>
+            <p>Understanding the AWS network flow</p>
+        </div>
+
+        <div class="architecture-box">
+
+            <h3>AWS VPC Infrastructure</h3>
+
+            <div class="flow">
+
+                <div class="flow-item">
+                    🌍 Internet
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="flow-item">
+                    Internet Gateway
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="flow-item">
+                    Public Route Table
+                </div>
+
+            </div>
+
+            <div class="subnets">
+
+                <div class="subnet public">
+                    <h4>🟠 Public Subnet</h4>
+                    <p>10.0.1.0/24</p>
+                    <br>
+                    <p>Public EC2 Instance</p>
+                    <p>Linux + Apache</p>
+                    <p>Website Hosting</p>
+                </div>
+
+                <div class="subnet private">
+                    <h4>🔵 Private Subnet</h4>
+                    <p>10.0.2.0/24</p>
+                    <br>
+                    <p>Private EC2 Instance</p>
+                    <p>Internal Services</p>
+                    <p>Secure Network</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Technologies -->
+
+    <section id="technologies">
+
+        <div class="section-title">
+            <h2>Technologies Used</h2>
+            <p>Tools and technologies implemented</p>
+        </div>
+
+        <div class="tech-list">
+            <div class="tech">AWS</div>
+            <div class="tech">Linux</div>
+            <div class="tech">EC2</div>
+            <div class="tech">VPC</div>
+            <div class="tech">HTML</div>
+            <div class="tech">CSS</div>
+            <div class="tech">Apache</div>
+            <div class="tech">Networking</div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>
+            Designed for my
+            <span>AWS Cloud Infrastructure Project</span>
+        </p>
+
+        <p>
+            Built with HTML, CSS, Linux and AWS EC2
+        </p>
+
+        <p>
+            © 2026 Cloud Project | All Rights Reserved
+        </p>
+    </footer>
+
+</body>
+</html>
