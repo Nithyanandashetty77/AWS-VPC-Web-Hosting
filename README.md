@@ -93,7 +93,8 @@ Cloud Computing and AWS Hands-On Project
 <img width="1863" height="655" alt="EC2 Lanunch- Pub-Subnet" src="https://github.com/user-attachments/assets/a2a350f4-0d7c-4dd9-a0ac-9887c624587c" />
 
 ### 11. Linux Command
-<img width="1910" height="652" alt="Linux Command.png" src="https://github.com/user-attachments/assets/d01da5f9-f84b-49c5-9646-a4dd25f9b4cd" />
+<img width="1910" height="623" alt="Linux Command png" src="https://github.com/user-attachments/assets/a763ce27-59f4-4abe-87ce-52c94f65d1a1" />
+
 
 ### 12. HTTP Status
  <img width="1401" height="447" alt="HTTP Status png" src="https://github.com/user-attachments/assets/ce4f8fcd-4c2a-40c0-90f0-b9305afd121e" />
