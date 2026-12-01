@@ -62,37 +62,40 @@ Cloud Computing and AWS Hands-On Project
 
 ## Project Screenshots
 
-### 1. Webpage Output
+### 1. Project Architecture
+<img width="1251" height="905" alt="Screenshot 2026-11-30 122623" src="https://github.com/user-attachments/assets/eee8180d-85e0-464c-ac8f-4419d2e2123b" />
+
+### 2. Webpage Output
 <img width="1863" height="880" alt="AWS-Website- output png" src="https://github.com/user-attachments/assets/833a3d9b-8628-4fc4-bc16-0d011990d557" />
 
-### 2. Created AWS VPC
+### 3. Created AWS VPC
 <img width="1327" height="676" alt="VPC.png" src="https://github.com/user-attachments/assets/27db5ca4-6990-43a8-b348-f0deaec5ab9a" />
 
-### 3. Internet Gateway & Attach to VPC
+### 4. Internet Gateway & Attach to VPC
 <img width="1612" height="345" alt="Internet-Gateway.png" src="https://github.com/user-attachments/assets/87136622-170d-4e38-af40-d64710ae1aa3" />
 
-### 4. Public and Private Subnets
+### 5. Public and Private Subnets
 <img width="1590" height="347" alt="Public   Private Subnets.png" src="https://github.com/user-attachments/assets/b9c3c29d-6693-4404-a3d6-812a3aa35ae9" />
 
-### 5. Route Tables
+### 6. Route Tables
 <img width="1607" height="348" alt="Route Tables.png" src="https://github.com/user-attachments/assets/f84eacd2-2cf6-438c-b874-00a48022e947" />
 
-### 6. Route Edits
+### 7. Route Edits
 <img width="1888" height="452" alt="Routes Edit.png" src="https://github.com/user-attachments/assets/ec9d74f7-afaa-420d-81cb-3b406ef98a9c" />
 
-### 7. Attach Routable to Public-Subnet
+### 8. Attach Routable to Public-Subnet
 <img width="1891" height="560" alt="Attach Rot table to Pub-Subnet.png" src="https://github.com/user-attachments/assets/6009b330-8409-409f-b644-5d9f58c117a9" />
 
-### 8. EC2 Instances Public & Private
+### 9. EC2 Instances Public & Private
 <img width="1597" height="246" alt="Instances Public and Private png" src="https://github.com/user-attachments/assets/480cc3a1-1b8d-47cc-b664-a6b0f1078ff0" />
 
-### 9. EC2 Launch Public Instances
+### 10. EC2 Launch Public Instances
 <img width="1863" height="655" alt="EC2 Lanunch- Pub-Subnet" src="https://github.com/user-attachments/assets/a2a350f4-0d7c-4dd9-a0ac-9887c624587c" />
 
-### 10. Linux Command
+### 11. Linux Command
 <img width="1910" height="652" alt="Linux Command.png" src="https://github.com/user-attachments/assets/d01da5f9-f84b-49c5-9646-a4dd25f9b4cd" />
 
-### 11. HTTP Status
+### 12. HTTP Status
  <img width="1401" height="447" alt="HTTP Status png" src="https://github.com/user-attachments/assets/ce4f8fcd-4c2a-40c0-90f0-b9305afd121e" />
 
 ### 12. Linux Command 2
