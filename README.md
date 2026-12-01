@@ -18,7 +18,7 @@ and host a website using a Linux EC2 instance.
 
 - AWS Cloud
 - Linux
-- Apache Web Server
+- HTTPD Web Server
 - HTML
 - CSS
 
@@ -36,10 +36,11 @@ The website is hosted on a Linux EC2 instance using Apache HTTP Server.
 ## Linux Commands
 
 ```bash
-sudo apt update
-sudo apt install apache2 -y
-sudo systemctl enable --now apache2
-sudo systemctl status apache2
+sudo yum update
+sudo yum install httpd -y
+sudo systemctl start httpd
+sudo systemctl enable httpd
+sudo systemctl status httpd
 ```
 
 ## Project Learning Outcomes
