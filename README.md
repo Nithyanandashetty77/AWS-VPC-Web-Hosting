@@ -102,4 +102,6 @@ Cloud Computing and AWS Hands-On Project
 ### 12. Linux Command 2
 <img width="927" height="282" alt="Linux Command 2 png" src="https://github.com/user-attachments/assets/4f1f4d15-db9d-4ffd-8c4b-937b70e3d841" />
 
- 
+### 13. Private-EC2-Connection-Error
+<img width="1917" height="787" alt="Private-EC2-Connection-Error png" src="https://github.com/user-attachments/assets/6f9ec763-1e43-4e7a-91ac-5fc63ae1ed55" />
+
