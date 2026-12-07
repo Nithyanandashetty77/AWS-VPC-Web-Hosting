@@ -105,3 +105,5 @@ Cloud Computing and AWS Hands-On Project
 ### 13. Private-EC2-Connection-Error
 <img width="1917" height="787" alt="Private-EC2-Connection-Error png" src="https://github.com/user-attachments/assets/6f9ec763-1e43-4e7a-91ac-5fc63ae1ed55" />
 
+Project managed using Git commands.
+
